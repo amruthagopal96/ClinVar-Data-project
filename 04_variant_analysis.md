@@ -1,0 +1,4 @@
+# Stage 4: Descriptive and comparative analysis
+The 137 HCM records were summarised by germline classification, variant type and gene annotation. The classification counts were benign 47, likely benign 6, uncertain significance 39, likely pathogenic 18 and pathogenic 27. Single nucleotide variants accounted for 131 of 137 records.
+Some molecular-consequence fields contained multiple terms separated by a vertical bar. These were split and expanded for annotation-level counting. The 137 original records produced 150 expanded entries, including one missing annotation; these entries do not represent 150 independent variants.
+Cross-tabulations were used to compare molecular-consequence annotations and variant types with germline classification. These analyses are descriptive and do not independently establish pathogenicity.
