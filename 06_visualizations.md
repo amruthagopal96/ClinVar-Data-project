@@ -1,0 +1,3 @@
+# Stage 6: Scientific visualisations
+Five figures summarise the final descriptive analysis: (1) germline classification frequencies, (2) variant type distribution, (3) molecular consequence annotation frequencies, (4) a heatmap of consequence annotations against germline classification and (5) biochemical group changes among eligible VUS substitutions.
+The figure files are available in the figures folder. The complete plotting code is retained in the Jupyter notebook. Figure 3 and Figure 4 use annotation-level counts, whereas Figures 1 and 2 use variant-record counts. Figure 5 has a denominator of 34 eligible substitutions.
