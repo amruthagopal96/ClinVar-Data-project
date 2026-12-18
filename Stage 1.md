@@ -1,11 +1,4 @@
-### Stage 1: Data exploration — Python (Pandas)
-
-Downloaded and explored genetic variant data from ClinVar in CSV format using Python and the Pandas library. Loaded the dataset into a DataFrame, examined its structure, identified the available columns, and explored the distribution of associated conditions. The original dataset contained 157 expert-panel-reviewed variants, including 137 associated with Hypertrophic Cardiomyopathy (HCM), 19 with Primary Dilated Cardiomyopathy (DCM), and 1 with unspecified cardiomyopathy.
-```python
-hcm_df = df[df["Condition(s)"] == "Hypertrophic cardiomyopathy"]
-
-print(hcm_df.shape)
-```
-out put:(137, 18)
-
-Filtered the dataset to extract the 137 HCM-associated variants into a separate DataFrame (`hcm_df`). 
+# Stage 1: Data acquisition and inspection
+The source dataset was downloaded from NCBI ClinVar on 30 October 2026 as a tab-separated export. The downloaded file contained 157 records and 18 columns. The analysis used publicly available variant annotations, including gene, condition, variant type, molecular consequence, germline classification and review status.
+Initial inspection in Pandas checked the dataset dimensions, column names and distribution of recorded conditions. Filtering for “Hypertrophic cardiomyopathy” retained 137 records. The remaining 20 records were not included in the HCM-specific analysis.
+The source file is preserved in the data folder. The notebook documents the filtering procedure.
