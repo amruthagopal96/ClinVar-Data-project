@@ -5,7 +5,12 @@ ClinVar export downloaded 30 October 2026. Initial records: 157, HCM specific re
 ## Main findings
 Germline classifications: benign 47, likely benign 6, uncertain significance 39, likely pathogenic 18 and pathogenic 27. Single nucleotide variants: 131/137. Missense consequence annotations: 89. Eligible VUS amino acid substitutions: 34, of which 22 changed broad biochemical group.
 ## Explore the project
-Start with `report/` for the scientific write-up, `notebooks/` for the full Python workflow, `figures/` for the five final visualisations, `sql/` for database queries and `docs/stages/` for short explanations of each stage.
+
+Start with the `report/` folder for the complete scientific report and `notebooks/` for the Python analysis.
+
+The `docs/stages/` folder provides a stage-by-stage explanation of the computational workflow, while `sql/` contains the database queries and `figures/` contains the five final visualisations.
+
+For readers who want to understand the biological background, `docs/genetics_background.md` provides introductory notes on ClinVar, MYH7, MHRT, genetic variants and their clinical classifications.
 ## Interpretation
 The findings are descriptive and do not independently determine pathogenicity or reclassify VUS.
 ## Data and code availability
